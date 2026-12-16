@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=2de82fe75009ff5562df3cdcdbd8b9c4938630789d7c4bfde4f47eace1a2c2e6 -->
+<!-- phil-dev source-sha256=44ad68bb55c1f0f91b16924cdce244400986c051830787431d3ae173aac90e0f -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,21 @@
 Tous les changements notables de `phil/digital-downloads` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.0-alpha - 2026-12-16
+
+### Sécurité
+
+- `Email::normalize()` ne met en minuscules que le domaine d'une adresse et garde la casse de sa partie locale, qui peut
+  distinguer deux boîtes (RFC 5321, section 2.4) : `Zoe@example.org` et `zoe@example.org` ne partagent plus une page de
+  téléchargement, ni une commande de `Giveaways::orderOf()`. Les droits, pages et demandes enregistrés avant l'étaient
+  sous l'adresse tout en minuscules : un acheteur dont la partie locale porte des majuscules ne les trouve plus sur la
+  page de cette adresse. Avant de les déplacer vers l'adresse telle que la boutique l'a reçue, ou d'émettre une page de
+  nouveau, vérifiez que deux boîtes de la boutique ne partagent pas la clé en minuscules.
+- Exige `symfony/http-foundation` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur
+  les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/http-foundation` `CVE-2026-149603`
+  (élevé), `CVE-2026-149628` (élevé), `CVE-2026-151726` (élevé), `CVE-2026-149601`, `CVE-2026-149602`,
+  `CVE-2026-149622`, `CVE-2026-151222` et `CVE-2026-150267`.
 
 ## 0.1.1-alpha - 2026-12-15
 
