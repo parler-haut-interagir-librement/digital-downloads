@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=f3a75d3a75e0af2ab37618747d51bb0c0c19710d2ac0fe986bc11c302e86370d -->
+<!-- phil-dev source-sha256=a4c311e5f8f2244be9ba7b197bbef48c8b8520e458000f1e9b0bdadc38c71c8f -->
 # phil/digital-downloads
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/digital-downloads/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/digital-downloads)
 
 **Vendre des fichiers et les livrer : une page de téléchargement par acheteur sans compte, des liens signés de courte
 durée, des droits fixés à l'achat, des PDF marqués.**
@@ -41,6 +43,7 @@ gabarits appartiennent à l'application, ou à phil/digital-downloads-bundle ; l
 | Les produits gratuits contre une adresse confirmée, par double inscription | Implémenté et testé |
 | Les PDF marqués du nom du détenteur et de la commande, par défaut pour les produits gratuits seulement | Implémenté et testé |
 | Les magasins en mémoire et Doctrine DBAL, avec leurs tables | Implémenté et testé |
+| Les droits de la 0.1 déplacés vers l'adresse de leur commande, les clés que deux boîtes partagent refusées | Implémenté et testé |
 | Les courriels, les routes et les gabarits | Hors de la bibliothèque : phil/digital-downloads-bundle les fournit |
 
 ## Documentation

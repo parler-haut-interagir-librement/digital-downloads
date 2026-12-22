@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=44ad68bb55c1f0f91b16924cdce244400986c051830787431d3ae173aac90e0f -->
+<!-- phil-dev source-sha256=6f5d0845d4042be36fbfa25d52b29a814f4bb35ac3cd3a4aad97eceea23ae89a -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,21 @@
 Tous les changements notables de `phil/digital-downloads` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.1-alpha - 2026-12-22
+
+### Modifié
+
+- Exige `phil/pdf-watermark` 0.2, la version mineure publiée le 2026-12-18, et aucune plus ancienne.
+
+## 0.3.0-alpha - 2026-12-18
+
+### Ajouté
+
+- `Doctrine\KeyMigration` et `Doctrine\KeyPlan` : les droits que la 0.1 gardait sous l'adresse entièrement en
+  minuscules déplacés vers l'adresse que la boutique a reçue pour leur commande, en une transaction ; une clé dont les
+  commandes donnent deux adresses est partagée par deux boîtes, refusée et listée ; un droit dont la commande ne donne
+  aucune adresse de sa clé reste où il est.
 
 ## 0.2.0-alpha - 2026-12-16
 
